@@ -1,30 +1,30 @@
 <template>
   <section
     id="alumni"
-    class="flex flex-col gap-8 px-4 md:px-20 py-10 md:py-30 bg-black"
+    class="flex flex-col gap-8 px-4 lg:px-20 py-10 lg:py-30 bg-black"
   >
     <h2
-      class="mx-auto md:mb-16 text-6xl md:text-9xl font-medium text-yellow-300 uppercase leading-[105px]"
+      class="mx-auto lg:mb-16 text-6xl lg:text-9xl font-medium text-yellow-300 uppercase leading-[105px]"
     >
       ALUMNII
     </h2>
-    <div class="flex md:flex-row md:justify-between gap-5 max-md:flex-col">
-      <div class="md:w-6/12 max-md:ml-0 max-md:w-full">
+    <div class="flex lg:flex-row lg:justify-between gap-5 max-lg:flex-col">
+      <div class="lg:w-6/12 max-lg:ml-0 max-lg:w-full">
         <div
-          class="md:mb-5 text-2xl md:text-4xl font-medium text-white uppercase"
+          class="lg:mb-5 text-2xl lg:text-4xl font-medium text-white uppercase"
         >
           Anul: {{ year ? year : "Toti" }}
         </div>
       </div>
       <div
-        class="flex gap-2 md:gap-5 justify-end items-center mb-4 md:mb-10 justify-end"
+        class="flex gap-2 lg:gap-5 justify-end items-center mb-4 lg:mb-10 justify-end"
       >
-        <div class="max-md:ml-0 justify-end max-md:w-full relative">
+        <div class="max-lg:ml-0 justify-end max-lg:w-full relative">
           <button
-            class="flex gap-2 md:gap-5 justify-end items-center mb-2"
+            class="flex gap-2 cursor-pointer lg:gap-5 justify-end items-center mb-2"
             @click="toggleDropdown"
           >
-            <div class="text-2xl md:text-4xl font-medium text-white uppercase">
+            <div class="text-2xl lg:text-4xl font-medium text-white uppercase">
               Filter
             </div>
             <NuxtIcon name="filter" filled class="text-4xl pt-2" />
@@ -54,12 +54,12 @@
         v-for="(card, index) in alumni"
         :key="index"
         class="flex flex-col p-6 border-2 border-yellow-300 border-solid"
-        :class="[`h-[${557 + index * 2}px]`]"
+        :class="[`h-[${550 + index * 2}px]`]"
       >
         <img
           :src="card.image"
           alt="Poză alumn"
-          class="mb-5 w-full h-[370px] object-cover"
+          class="mb-5 w-full h-[360px] object-cover"
         />
 
         <div class="flex gap-2.5 mb-3">
@@ -98,7 +98,7 @@ const props = defineProps<{
   loading: boolean;
 }>();
 
-const years = [2020, 2021, 2022, 2023, 2024];
+const years = [2024, 2023, 2022, 2021, 2020];
 const dropdownOpen = ref(false);
 const selectedYear = defineModel<string | null | number>("selectedYear");
 

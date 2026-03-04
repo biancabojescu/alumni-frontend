@@ -8,13 +8,13 @@
             v-if="!loginSuccessMessage"
             class="text-center text-lg font-light text-yellow-300"
           >
-            Conecteaza-te cu adresa ta @bestis.
+            Conecteaza-te cu adresa ta @bestis.ro
           </p>
         </div>
       </div>
       <div class="flex w-full flex-col items-center gap-10">
         <div
-          class="flex w-full flex-col gap-10 max-sm:px-10 max-lg:px-20 px-40 xl:px-60 py-6"
+          class="flex w-full flex-col gap-10 max-lg:px-10 max-lg:px-20 px-40 xl:px-60 py-6"
         >
           <div class="flex flex-col xl:px-60 gap-6">
             <div class="items-left flex flex-col justify-start gap-6 text-sm">

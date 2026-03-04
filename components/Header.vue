@@ -6,24 +6,24 @@
     <nav class="flex gap-10 items-center">
       <a
         href="#acasa"
-        class="font-medium tracking-wide text-white uppercase max-md:hidden"
+        class="font-medium tracking-wide text-white uppercase max-lg:hidden"
       >
         ACASĂ
       </a>
       <a
         href="#aniversari"
-        class="font-medium tracking-wide text-white uppercase max-md:hidden"
+        class="font-medium tracking-wide text-white uppercase max-lg:hidden"
       >
         Aniversări
       </a>
       <a
         href="#alumni"
-        class="font-medium tracking-wide text-white uppercase max-md:hidden"
+        class="font-medium tracking-wide text-white uppercase max-lg:hidden"
       >
         Alumni
       </a>
       <button
-        class="px-5 py-2 font-medium text-center text-black uppercase bg-yellow-300 rounded-full w-full"
+        class="px-5 py-2 font-medium text-center text-black uppercase bg-yellow-300 rounded-full w-full cursor-pointer"
         @click="logout"
       >
         <NuxtIcon name="logout" filled class="text-xl" />
@@ -41,6 +41,6 @@ const router = useRouter();
 const logout = () => {
   authStore.token = null;
   localStorage.removeItem(LOCAL_STORAGE_VARIABLES.token);
-  router.push("/");
+  router.push("/login");
 };
 </script>

@@ -13,7 +13,9 @@
     />
 
     <!-- <TestimonialSection /> -->
-    <div class="text-center pb-20 text-6xl text-bold text-yellow-300">
+    <div
+      class="text-center px-2 pb-20 max-lg:text-5xl text-6xl text-bold text-yellow-300"
+    >
       Acuși alumnii 2025...
     </div>
   </div>
@@ -33,7 +35,7 @@ const selectedYear = ref();
 
 const alumni = computed(() =>
   alumnInfos.value.map((alumn) => ({
-    image: "/images/tuborg.jpeg",
+    image: `/images/alumni/${alumn.anul_alumnizarii}/${alumn.nume}.jpg`,
     name: alumn.nume,
     description: alumn.activitati,
     year: alumn.anul_alumnizarii,

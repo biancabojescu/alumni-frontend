@@ -1,9 +1,9 @@
 <template>
   <footer class="bg-black text-white px-6 py-20 border-t-6 border-yellow-300">
     <div
-      class="w-full justify-center items-center flex md:flex-row flex-col px-6 md:px-20 gap-10 md:gap-40"
+      class="w-full justify-center items-center flex lg:flex-row flex-col px-6 lg:px-20 gap-10 lg:gap-40"
     >
-      <div class="flex flex-col items-center md:items-start space-y-8">
+      <div class="flex flex-col items-center lg:justify-center space-y-8">
         <a
           href="https://www.tuiasi.ro"
           target="_blank"
@@ -12,21 +12,21 @@
           <img
             src="/public/images/asachi_logo.png"
             alt="Logo Asachi"
-            class="h-40"
+            class="h-30"
           />
         </a>
 
         <div class="flex space-x-8">
           <a
             href="https://www.facebook.com/bestiasi"
-            class="hover:text-yellow-300 text-4xl elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-6c0653b"
+            class="hover:text-yellow-300 text-3xl elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-6c0653b"
             aria-label="Facebook"
             target="_blank"
           >
             <i class="fab fa-facebook-f"></i
           ></a>
           <a
-            class="hover:text-yellow-300 text-4xl elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-0bc3842"
+            class="hover:text-yellow-300 text-3xl elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-0bc3842"
             href="https://www.instagram.com/bestiasi/?hl=en"
             aria-label="Instagram"
             target="_blank"
@@ -34,7 +34,7 @@
             <i class="fab fa-instagram"></i>
           </a>
           <a
-            class="hover:text-yellow-300 text-4xl elementor-icon elementor-social-icon elementor-social-icon-linkedin-in elementor-repeater-item-f994126"
+            class="hover:text-yellow-300 text-3xl elementor-icon elementor-social-icon elementor-social-icon-linkedin-in elementor-repeater-item-f994126"
             href="https://www.linkedin.com/company/best-iasi/mycompany/"
             aria-label="Linkedin"
             target="_blank"
@@ -42,7 +42,7 @@
             <i class="fab fa-linkedin-in"></i>
           </a>
           <a
-            class="hover:text-yellow-300 text-4xl elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-d83e693"
+            class="hover:text-yellow-300 text-3xl elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-d83e693"
             href="https://www.youtube.com/channel/UC1DuRUKQkxWv7cgeihAm79w"
             aria-label="YouTube"
             target="_blank"

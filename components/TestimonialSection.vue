@@ -7,10 +7,10 @@
       class="w-full"
     >
       <Slide v-for="(testimonial, index) in testimonials" :key="index">
-        <section class="px-4 md:px-20 py-6 w-full">
+        <section class="px-4 lg:px-20 py-6 w-full">
           <div class="border-2 border-white p-4">
             <div
-              class="flex flex-col md:flex-row md:justify-between gap-4 border-b-2 border-white pb-4"
+              class="flex flex-col lg:flex-row lg:justify-between gap-4 border-b-2 border-white pb-4"
             >
               <div class="text-white text-sm uppercase">
                 <span>Nume: </span>
@@ -37,13 +37,13 @@
                 }}</span>
               </div>
             </div>
-            <div class="flex flex-col md:flex-row items-center gap-6 mt-6">
+            <div class="flex flex-col lg:flex-row items-center gap-6 mt-6">
               <img
                 :src="testimonial.imageUrl"
                 :alt="testimonial.name"
-                class="w-full md:w-[400px] h-auto object-cover"
+                class="w-full lg:w-[400px] h-auto object-cover"
               />
-              <div class="relative text-white text-lg md:text-2xl px-4">
+              <div class="relative text-white text-lg lg:text-2xl px-4">
                 <svg
                   width="60"
                   height="60"

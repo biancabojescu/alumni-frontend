@@ -99,11 +99,11 @@ const getInputClasses = computed(() => {
 
   const sizeClasses = {
     compact:
-      "p-2 text-xs placeholder:text-xs sm:text-sm sm:placeholder:text-sm",
+      "p-2 text-xs placeholder:text-xs lg:text-sm lg:placeholder:text-sm",
     default:
-      "p-4 text-xs placeholder:text-sm sm:text-sm sm:placeholder:text-base",
+      "p-4 text-xs placeholder:text-sm lg:text-sm lg:placeholder:text-base",
     mobile:
-      "text-[15px] placeholder:text-[15px] sm:text-sm sm:placeholder:text-sm",
+      "text-[15px] placeholder:text-[15px] lg:text-sm lg:placeholder:text-sm",
   };
 
   return [
